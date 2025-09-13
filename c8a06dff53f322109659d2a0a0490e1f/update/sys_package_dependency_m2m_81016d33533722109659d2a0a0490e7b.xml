@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">807ea76a88122210559020d480f9d26e</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 05:26:32</sys_created_on>
+        <sys_id>81016d33533722109659d2a0a0490e7b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Application-Loaner Request" source="x_1815703_applicat">c8a06dff53f322109659d2a0a0490e1f</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 05:26:32</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>
